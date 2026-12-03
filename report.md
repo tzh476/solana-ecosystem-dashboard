@@ -1,6 +1,6 @@
 # Solana Ecosystem Auto-Updating Report
 
-Generated: `2026-12-02T02:24:50+00:00`
+Generated: `2026-12-03T07:16:02+00:00`
 
 ## Executive Summary
 
@@ -11,27 +11,27 @@ This report combines live network, validator, market, and TVL signals into a rep
 | Metric | Value |
 | --- | ---: |
 | Network health | ok |
-| Epoch | 1102 |
-| Epoch progress | 77.70% |
-| Absolute slot | 476.40M |
-| Block height | 454.41M |
-| Transactions processed | 569.27B |
-| Latest TPS | 1.22K |
-| Average TPS, last 24 samples | 1.36K |
-| Average slot time, last 24 samples | 215 ms |
-| Active validators | 643 |
-| Delinquent validators | 30 |
-| Delinquent validator ratio | 4.46% |
-| Top 10 validator stake share | 24.90% |
-| SOL price | $72.29 |
-| SOL 24h change | -1.38% |
-| Solana TVL | $4.69B |
-| Stablecoin supply | $12.61B |
-| DEX volume, 24h | $1.27B |
+| Epoch | 1103 |
+| Epoch progress | 89.74% |
+| Absolute slot | 476.88M |
+| Block height | 454.90M |
+| Transactions processed | 569.44B |
+| Latest TPS | 1.59K |
+| Average TPS, last 24 samples | 1.75K |
+| Average slot time, last 24 samples | 214 ms |
+| Active validators | 645 |
+| Delinquent validators | 28 |
+| Delinquent validator ratio | 4.16% |
+| Top 10 validator stake share | 24.80% |
+| SOL price | $67.02 |
+| SOL 24h change | -7.36% |
+| Solana TVL | $4.64B |
+| Stablecoin supply | $12.71B |
+| DEX volume, 24h | $1.22B |
 
 ## Anomaly Flags
 
-- **info / data_fetch**: One or more data sources returned errors.
+- No threshold-based anomalies detected in this run.
 
 ## Automation Notes
 
@@ -49,7 +49,3 @@ This report combines live network, validator, market, and TVL signals into a rep
 - defillama_chains: https://api.llama.fi/v2/chains
 - defillama_solana_dex_volume: https://api.llama.fi/overview/dexs/solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true
 - defillama_solana_stablecoins: https://stablecoins.llama.fi/stablecoincharts/Solana
-
-## Fetch Errors
-
-- getSupply: TimeoutError: The read operation timed out

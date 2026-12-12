@@ -1,6 +1,6 @@
 # Solana Ecosystem Auto-Updating Report
 
-Generated: `2026-12-11T15:03:20+00:00`
+Generated: `2026-12-12T09:32:20+00:00`
 
 ## Executive Summary
 
@@ -11,22 +11,22 @@ This report combines live network, validator, market, and TVL signals into a rep
 | Metric | Value |
 | --- | ---: |
 | Network health | ok |
-| Epoch | 1111 |
-| Epoch progress | 67.97% |
-| Absolute slot | 480.25M |
-| Block height | 458.25M |
-| Transactions processed | 570.74B |
-| Latest TPS | 2.71K |
-| Average TPS, last 24 samples | 2.47K |
-| Average slot time, last 24 samples | 215 ms |
+| Epoch | 1112 |
+| Epoch progress | 39.83% |
+| Absolute slot | 480.56M |
+| Block height | 458.56M |
+| Transactions processed | 570.86B |
+| Latest TPS | 1.28K |
+| Average TPS, last 24 samples | 1.12K |
+| Average slot time, last 24 samples | 214 ms |
 | Active validators | 636 |
-| Delinquent validators | 42 |
-| Delinquent validator ratio | 6.19% |
-| Top 10 validator stake share | 25.11% |
-| SOL price | $56.05 |
-| SOL 24h change | -5.85% |
-| Solana TVL | $4.03B |
-| Stablecoin supply | $13.12B |
+| Delinquent validators | 45 |
+| Delinquent validator ratio | 6.61% |
+| Top 10 validator stake share | 25.02% |
+| SOL price | $57.71 |
+| SOL 24h change | 1.31% |
+| Solana TVL | $4.04B |
+| Stablecoin supply | $13.21B |
 | DEX volume, 24h | $1.11B |
 
 ## Anomaly Flags

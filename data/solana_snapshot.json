@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:26:29+00:00",
+  "generated_at": "2026-12-29T07:04:07+00:00",
   "sources": {
     "solana_rpc": "https://api.mainnet-beta.solana.com",
     "coingecko_price": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true",
@@ -11,205 +11,205 @@
   "metrics": {
     "network": {
       "health": "ok",
-      "epoch": 1127,
-      "absolute_slot": 487161970,
-      "block_height": 465161058,
-      "transaction_count": 573297869650,
-      "epoch_progress_pct": 68.97453703703704,
-      "avg_tps_24_samples": 2300.241666666667,
-      "latest_tps": 2157.233333333333,
-      "avg_slot_time_ms_24_samples": 216.80142453931114,
-      "latest_slot_time_ms": 213.52313167259788
+      "epoch": 1128,
+      "absolute_slot": 487305571,
+      "block_height": 465304616,
+      "transaction_count": 573363051768,
+      "epoch_progress_pct": 2.2155092592592593,
+      "avg_tps_24_samples": 2176.0243055555557,
+      "latest_tps": 1952.6666666666667,
+      "avg_slot_time_ms_24_samples": 206.28859027720634,
+      "latest_slot_time_ms": 215.82733812949638
     },
     "validators": {
-      "active": 639,
-      "delinquent": 54,
-      "delinquent_pct": 7.792207792207792,
-      "top10_stake_pct": 25.211553952732118
+      "active": 637,
+      "delinquent": 56,
+      "delinquent_pct": 8.080808080808081,
+      "top10_stake_pct": 25.338926370951864
     },
     "economics": {
-      "sol_usd": 59.28,
-      "sol_usd_24h_change_pct": -1.5690770810049794,
-      "tvl_usd": 4070897096.224952,
-      "stablecoins_usd": 12625327891.65,
-      "dex_volume_24h_usd": 806949254.2300001
+      "sol_usd": 59.96,
+      "sol_usd_24h_change_pct": 1.7333394144420076,
+      "tvl_usd": 4109639897.5275426,
+      "stablecoins_usd": 12698836732.37,
+      "dex_volume_24h_usd": 1087414281.56
     },
     "supply": {
-      "circulating": 596746299619194136,
-      "nonCirculating": 43291612942601578,
+      "circulating": 596801462325946540,
+      "nonCirculating": 43296912908620255,
       "nonCirculatingAccounts": [],
-      "total": 640037912561795714
+      "total": 640098375234566795
     }
   },
   "samples": {
     "recent_performance": [
       {
-        "numNonVoteTransactions": 129434,
-        "numSlots": 281,
-        "numTransactions": 129434,
+        "numNonVoteTransactions": 117159,
+        "numSlots": 278,
+        "numTransactions": 117160,
         "samplePeriodSecs": 60,
-        "slot": 487161711
+        "slot": 487305556
       },
       {
-        "numNonVoteTransactions": 168417,
-        "numSlots": 276,
-        "numTransactions": 168417,
+        "numNonVoteTransactions": 98342,
+        "numSlots": 278,
+        "numTransactions": 98342,
         "samplePeriodSecs": 60,
-        "slot": 487161430
+        "slot": 487305278
       },
       {
-        "numNonVoteTransactions": 126441,
-        "numSlots": 276,
-        "numTransactions": 126441,
-        "samplePeriodSecs": 60,
-        "slot": 487161154
-      },
-      {
-        "numNonVoteTransactions": 145052,
-        "numSlots": 277,
-        "numTransactions": 145052,
-        "samplePeriodSecs": 60,
-        "slot": 487160878
-      },
-      {
-        "numNonVoteTransactions": 150888,
-        "numSlots": 276,
-        "numTransactions": 150888,
-        "samplePeriodSecs": 60,
-        "slot": 487160601
-      },
-      {
-        "numNonVoteTransactions": 130723,
-        "numSlots": 279,
-        "numTransactions": 130723,
-        "samplePeriodSecs": 60,
-        "slot": 487160325
-      },
-      {
-        "numNonVoteTransactions": 144004,
-        "numSlots": 281,
-        "numTransactions": 144004,
-        "samplePeriodSecs": 60,
-        "slot": 487160046
-      },
-      {
-        "numNonVoteTransactions": 149004,
-        "numSlots": 276,
-        "numTransactions": 149004,
-        "samplePeriodSecs": 60,
-        "slot": 487159765
-      },
-      {
-        "numNonVoteTransactions": 160667,
-        "numSlots": 274,
-        "numTransactions": 160667,
-        "samplePeriodSecs": 60,
-        "slot": 487159489
-      },
-      {
-        "numNonVoteTransactions": 166435,
-        "numSlots": 280,
-        "numTransactions": 166435,
-        "samplePeriodSecs": 60,
-        "slot": 487159215
-      },
-      {
-        "numNonVoteTransactions": 172147,
+        "numNonVoteTransactions": 101400,
         "numSlots": 272,
-        "numTransactions": 172147,
+        "numTransactions": 101400,
         "samplePeriodSecs": 60,
-        "slot": 487158935
+        "slot": 487305000
       },
       {
-        "numNonVoteTransactions": 162015,
-        "numSlots": 274,
-        "numTransactions": 162015,
+        "numNonVoteTransactions": 104666,
+        "numSlots": 280,
+        "numTransactions": 104666,
         "samplePeriodSecs": 60,
-        "slot": 487158663
+        "slot": 487304728
       },
       {
-        "numNonVoteTransactions": 175624,
-        "numSlots": 275,
-        "numTransactions": 175624,
-        "samplePeriodSecs": 60,
-        "slot": 487158389
-      },
-      {
-        "numNonVoteTransactions": 159956,
-        "numSlots": 273,
-        "numTransactions": 159956,
-        "samplePeriodSecs": 60,
-        "slot": 487158114
-      },
-      {
-        "numNonVoteTransactions": 157338,
-        "numSlots": 277,
-        "numTransactions": 157338,
-        "samplePeriodSecs": 60,
-        "slot": 487157841
-      },
-      {
-        "numNonVoteTransactions": 131490,
-        "numSlots": 267,
-        "numTransactions": 131490,
-        "samplePeriodSecs": 60,
-        "slot": 487157564
-      },
-      {
-        "numNonVoteTransactions": 112675,
-        "numSlots": 278,
-        "numTransactions": 112675,
-        "samplePeriodSecs": 60,
-        "slot": 487157297
-      },
-      {
-        "numNonVoteTransactions": 109894,
-        "numSlots": 276,
-        "numTransactions": 109894,
-        "samplePeriodSecs": 60,
-        "slot": 487157019
-      },
-      {
-        "numNonVoteTransactions": 116291,
-        "numSlots": 282,
-        "numTransactions": 116291,
-        "samplePeriodSecs": 60,
-        "slot": 487156743
-      },
-      {
-        "numNonVoteTransactions": 107851,
-        "numSlots": 278,
-        "numTransactions": 107851,
-        "samplePeriodSecs": 60,
-        "slot": 487156461
-      },
-      {
-        "numNonVoteTransactions": 100857,
+        "numNonVoteTransactions": 96816,
         "numSlots": 279,
-        "numTransactions": 100857,
+        "numTransactions": 96816,
         "samplePeriodSecs": 60,
-        "slot": 487156183
+        "slot": 487304448
       },
       {
-        "numNonVoteTransactions": 102390,
+        "numNonVoteTransactions": 85380,
+        "numSlots": 271,
+        "numTransactions": 85380,
+        "samplePeriodSecs": 60,
+        "slot": 487304169
+      },
+      {
+        "numNonVoteTransactions": 115295,
+        "numSlots": 276,
+        "numTransactions": 115295,
+        "samplePeriodSecs": 60,
+        "slot": 487303898
+      },
+      {
+        "numNonVoteTransactions": 111567,
+        "numSlots": 278,
+        "numTransactions": 111567,
+        "samplePeriodSecs": 60,
+        "slot": 487303622
+      },
+      {
+        "numNonVoteTransactions": 103805,
+        "numSlots": 281,
+        "numTransactions": 103805,
+        "samplePeriodSecs": 60,
+        "slot": 487303344
+      },
+      {
+        "numNonVoteTransactions": 98800,
         "numSlots": 277,
-        "numTransactions": 102390,
+        "numTransactions": 98800,
         "samplePeriodSecs": 60,
-        "slot": 487155904
+        "slot": 487303063
       },
       {
-        "numNonVoteTransactions": 115786,
+        "numNonVoteTransactions": 113007,
         "numSlots": 277,
-        "numTransactions": 115786,
+        "numTransactions": 113007,
         "samplePeriodSecs": 60,
-        "slot": 487155627
+        "slot": 487302786
       },
       {
-        "numNonVoteTransactions": 116969,
+        "numNonVoteTransactions": 96598,
+        "numSlots": 276,
+        "numTransactions": 96598,
+        "samplePeriodSecs": 60,
+        "slot": 487302509
+      },
+      {
+        "numNonVoteTransactions": 116316,
+        "numSlots": 275,
+        "numTransactions": 116316,
+        "samplePeriodSecs": 60,
+        "slot": 487302233
+      },
+      {
+        "numNonVoteTransactions": 112646,
+        "numSlots": 275,
+        "numTransactions": 112646,
+        "samplePeriodSecs": 60,
+        "slot": 487301958
+      },
+      {
+        "numNonVoteTransactions": 119610,
+        "numSlots": 276,
+        "numTransactions": 119610,
+        "samplePeriodSecs": 60,
+        "slot": 487301683
+      },
+      {
+        "numNonVoteTransactions": 114581,
+        "numSlots": 280,
+        "numTransactions": 114581,
+        "samplePeriodSecs": 60,
+        "slot": 487301407
+      },
+      {
+        "numNonVoteTransactions": 109907,
+        "numSlots": 284,
+        "numTransactions": 109907,
+        "samplePeriodSecs": 60,
+        "slot": 487301127
+      },
+      {
+        "numNonVoteTransactions": 116529,
         "numSlots": 282,
-        "numTransactions": 116969,
+        "numTransactions": 116529,
         "samplePeriodSecs": 60,
-        "slot": 487155350
+        "slot": 487300843
+      },
+      {
+        "numNonVoteTransactions": 105682,
+        "numSlots": 279,
+        "numTransactions": 105682,
+        "samplePeriodSecs": 60,
+        "slot": 487300561
+      },
+      {
+        "numNonVoteTransactions": 96770,
+        "numSlots": 275,
+        "numTransactions": 96770,
+        "samplePeriodSecs": 60,
+        "slot": 487300282
+      },
+      {
+        "numNonVoteTransactions": 110160,
+        "numSlots": 270,
+        "numTransactions": 110160,
+        "samplePeriodSecs": 60,
+        "slot": 487300007
+      },
+      {
+        "numNonVoteTransactions": 166656,
+        "numSlots": 274,
+        "numTransactions": 166656,
+        "samplePeriodSecs": 60,
+        "slot": 487299737
+      },
+      {
+        "numNonVoteTransactions": 171761,
+        "numSlots": 434,
+        "numTransactions": 171761,
+        "samplePeriodSecs": 60,
+        "slot": 487299463
+      },
+      {
+        "numNonVoteTransactions": 550021,
+        "numSlots": 1309,
+        "numTransactions": 550021,
+        "samplePeriodSecs": 60,
+        "slot": 487299029
       }
     ]
   },
